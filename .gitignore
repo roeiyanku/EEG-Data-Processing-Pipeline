@@ -1,0 +1,14 @@
+# --- Python Environment ---
+.venv/
+__pycache__/
+
+# --- Data/Database ---
+*.db
+*.csv
+
+# --- IDE Settings (PyCharm) ---
+.idea/
+.DS_Store
+
+# --- OS Specifics ---
+Thumbs.db
